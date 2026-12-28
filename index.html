@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrvenTechAuditBot</title>
+<meta name="description" content="OrvenTechAuditBot nedir, sitenizi neden ziyaret eder ve nasıl durdurulur. What OrvenTechAuditBot is and how to stop it.">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1rem/1.6 system-ui, sans-serif; }
+h1, h2 { line-height: 1.25; }
+h2 { margin-top: 2rem; font-size: 1.2rem; }
+pre { padding: .85rem 1rem; border: 1px solid #8886; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+section + section { margin-top: 3.5rem; border-top: 1px solid #8886; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<nav><a href="#tr">Türkçe</a> · <a href="#en">English</a></nav>
+
+<section id="tr" lang="tr">
+<h1>OrvenTechAuditBot</h1>
+<p>OrvenTechAuditBot, OrvenTech'in site denetim aracının tarayıcısıdır. Site sahibinin izniyle, sitenin
+arama motorları ve yapay zekâ destekli arama için teknik durumunu inceleyen bir rapor hazırlamakta kullanılır.</p>
+
+<h2>Loglarınızda nasıl görünür?</h2>
+<pre>OrvenTechAuditBot/&lt;sürüm&gt; (+&lt;bu sayfanın adresi&gt;)</pre>
+
+<h2>Nasıl davranır?</h2>
+<ul>
+<li>robots.txt kurallarına uyar.</li>
+<li>Bir siteye saniyede en fazla 1 istek gönderir ve bir denetimde en fazla 50 sayfa tarar.</li>
+<li>Yalnızca herkese açık sayfaları okur. Giriş yapmaz, çerez göndermez.</li>
+<li>Bot korumasını, CAPTCHA'yı veya hız sınırlarını aşmaya çalışmaz.</li>
+</ul>
+
+<h2>Hangi verileri tutar?</h2>
+<p>Başlık, meta etiketleri, yapılandırılmış veri ve bağlantılar gibi teknik sayfa bilgilerini kaydeder. Yorum
+yazanların adı, e-posta veya telefon gibi kişisel bilgileri ayıklamaz. Sayfaların ham kopyası yalnızca hata
+ayıklama için yerel olarak, en fazla 30 gün saklanır.</p>
+
+<h2>Nasıl durdurulur?</h2>
+<p>robots.txt dosyanıza şunu ekleyin:</p>
+<pre>User-agent: OrvenTechAuditBot
+Disallow: /</pre>
+
+<h2>İletişim</h2>
+<p>Bu ziyareti beklemiyorsanız veya sorunuz varsa yazın: <a href="mailto:orventech.company@gmail.com">orventech.company@gmail.com</a>. Site adresinizi ve
+mümkünse ilgili log satırını ekleyin.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>OrvenTechAuditBot</h1>
+<p>OrvenTechAuditBot is the crawler of OrvenTech's website audit tool. With the site owner's permission, it is
+used to prepare a report on the technical state of a site for search engines and AI-assisted search.</p>
+
+<h2>How it appears in your logs</h2>
+<pre>OrvenTechAuditBot/&lt;version&gt; (+&lt;address of this page&gt;)</pre>
+
+<h2>How it behaves</h2>
+<ul>
+<li>It follows robots.txt rules.</li>
+<li>It sends at most 1 request per second to a site and crawls at most 50 pages per audit.</li>
+<li>It reads public pages only. It does not log in or send cookies.</li>
+<li>It does not try to get around bot protection, CAPTCHAs or rate limits.</li>
+</ul>
+
+<h2>What it stores</h2>
+<p>It records technical page facts such as titles, meta tags, structured data and links. It does not extract
+personal data such as reviewer names, emails or phone numbers. Raw page copies are kept locally for debugging
+only, for at most 30 days.</p>
+
+<h2>How to stop it</h2>
+<p>Add this to your robots.txt file:</p>
+<pre>User-agent: OrvenTechAuditBot
+Disallow: /</pre>
+
+<h2>Contact</h2>
+<p>If you did not expect this visit or have a question, write to <a href="mailto:orventech.company@gmail.com">orventech.company@gmail.com</a>. Please
+include your site address and, if possible, the log line.</p>
+</section>
+</body>
+</html>
